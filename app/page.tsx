@@ -827,9 +827,9 @@ export default function Home() {
   </h2>
 
   <p>
-    I'm open to AI Engineer, Generative AI Engineer,
+    I&apos;m open to AI Engineer, Generative AI Engineer,
     and Machine Learning opportunities.
-    Let's connect and build something meaningful.
+    Let&apos;s connect and build something meaningful.
   </p>
 
   <a
